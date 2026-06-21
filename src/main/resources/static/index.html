@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Ticket Reservation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🎬 Movie Ticket Reservation System</h1>
+<h2>🎥 Manage Movies</h2>
+<form id="movieForm">
+<label>Movie Title</label>
+<input type="text" id="movieTitle" required>
+<label>Genre</label>
+<input type="text" id="movieGenre">
+<label>Duration (e.g. 120 min)</label>
+<input type="text" id="movieDuration">
+<button type="submit">
+          Add Movie
+</button>
+</form>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Genre</th>
+<th>Duration</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="movieTable">
+</tbody>
+</table>
+<hr>
+<form id="bookingForm">
+<input type="hidden" id="bookingId">
+<label>Customer Name</label>
+<input type="text" id="customerName" required>
+<label>Movie Name</label>
+<select id="movieName" required>
+<option value="">-- Select Movie --</option>
+</select>
+<label>Seat Number</label>
+<input type="text" id="seatNumber" required>
+<label>Booking Date</label>
+<input type="date" id="bookingDate" required>
+<button type="submit">
+          Save Booking
+</button>
+</form>
+<hr>
+<h2>Booking List</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Customer</th>
+<th>Movie</th>
+<th>Seat</th>
+<th>Date</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="bookingTable">
+</tbody>
+</table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
